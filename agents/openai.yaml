@@ -1,0 +1,14 @@
+interface:
+  display_name: Shin Bijutsukai Patterns
+  short_description: Transform images into woodblock-inspired patterns
+  default_prompt: Use $make-shin-bijutsukai-patterns to transform this image into
+    a repeating woodblock-inspired pattern.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
